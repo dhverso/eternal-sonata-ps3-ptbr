@@ -82,7 +82,7 @@ Feche o jogo antes.
      (pode copiar as duas: cada uma só vale para a versão dela).
 
    O caminho final fica `mods/eternal_sonata_ptbr_idioma/mod.toml`, direto dentro de `mods`, não dentro de outra pasta.
-3. Abra o jogo, ative os mods se o Recomp pedir e, em **Opções > Texto**, escolha **Português**.
+3. Abra o jogo, ative os mods se o Recomp pedir e, em **Opções > Texto**, escolha **PT**.
 4. Reinicie o jogo se a tela pedir. Não continue de um *save state* feito antes da tradução.
 
 - **Para atualizar** a partir de uma versão anterior: apague de `mods` as pastas antigas da tradução e copie as novas.
@@ -99,7 +99,7 @@ Feche o jogo antes.
 
 | Sintoma | Causa provável |
 |---|---|
-| O idioma "Português" não aparece em Opções > Texto | Faltou copiar `eternal_sonata_ptbr_idioma`, a pasta ficou no lugar errado (tem que ficar `mods/eternal_sonata_ptbr_idioma/mod.toml`) ou o Recomp é antigo. |
+| A opção "PT" não aparece em Opções > Texto | Faltou copiar `eternal_sonata_ptbr_idioma`, a pasta ficou no lugar errado (tem que ficar `mods/eternal_sonata_ptbr_idioma/mod.toml`) ou o Recomp é antigo. |
 | Texto em inglês no jogo | Faltou a pasta da sua versão (`eternal_sonata_ptbr` para EUA, `eternal_sonata_ptbr_eur` para Europa) ou o mod não foi ativado. |
 | Imagens em inglês | A pasta do mod foi copiada incompleta; copie de novo a pasta inteira. |
 | Textos misturados depois de atualizar | Você carregou um *save state* feito com a versão anterior. Feche o jogo e continue pelo save normal. |
