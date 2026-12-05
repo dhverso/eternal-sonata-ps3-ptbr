@@ -20,16 +20,12 @@ inimigos, lugares e imagens com texto em português.
 
 ## 🖼️ Imagens
 
-<!-- FOTOS PENDENTES (jpg em imagens/fotos/, 2 por linha com legenda); trocar este bloco pela tabela quando existirem:
 | | |
 |---|---|
-| ![Legenda de lugar](imagens/fotos/01_legenda_lugar.jpg) | ![Menu](imagens/fotos/02_menu.jpg) |
-| Legendas de lugar | Menu |
-| ![Batalha](imagens/fotos/03_batalha.jpg) | ![Resultado](imagens/fotos/04_resultado.jpg) |
-| Batalha | Resultado da batalha |
-| ![Partituras](imagens/fotos/05_partituras.jpg) | ![Diálogo](imagens/fotos/06_dialogo.jpg) |
-| Menu de partituras | Diálogo |
--->
+| ![Tela de título](imagens/fotos/01_tela_titulo.jpg) | ![Diálogo](imagens/fotos/02_dialogo.jpg) |
+| Tela de título | Legendas das cenas |
+| ![Menu](imagens/fotos/03_menu.jpg) | ![Batalha](imagens/fotos/04_batalha.jpg) |
+| Menu | Batalha |
 
 ## 📥 Download
 
