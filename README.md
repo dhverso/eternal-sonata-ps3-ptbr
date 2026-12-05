@@ -1,4 +1,4 @@
-![Eternal Sonata — Tradução PT-BR](imagens/banner.png)
+![Eternal Sonata — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🎹 Eternal Sonata (PS3) — Tradução PT-BR
 
