@@ -1,0 +1,58 @@
+name: Erro na tradução
+description: Texto cortado, em inglês, erro de português, travamento...
+labels: ["erro"]
+body:
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de problema
+      options:
+        - Texto cortado ou saindo da caixa
+        - Texto ainda em inglês
+        - Erro de português ou tradução estranha
+        - Imagem com texto em inglês
+        - Imagem ou legenda de cena com problema
+        - Travamento ou tela preta
+        - Problema na instalação
+        - Outro
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde você joga
+      options: ["Versão EUA (BLUS30161)", "Versão Europa (BLES00444)"]
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução
+      placeholder: "v1.0"
+    validations:
+      required: true
+  - type: input
+    id: lugar
+    attributes:
+      label: Onde aconteceu
+      description: Capítulo, cidade, cena, batalha ou menu.
+      placeholder: "Capítulo 2, Ritardando, conversa com o Salsa"
+    validations:
+      required: true
+  - type: textarea
+    id: texto
+    attributes:
+      label: O que aparece e o que deveria aparecer
+      description: Copie o texto da tela. Se for erro de português, sugira a correção.
+    validations:
+      required: true
+  - type: textarea
+    id: print
+    attributes:
+      label: Print da tela
+      description: Arraste a imagem para cá. Ajuda muito!
+  - type: input
+    id: recomp
+    attributes:
+      label: Versão do EternalSonataReprise e sistema
+      placeholder: "EternalSonataReprise 1.4.0 / Windows 11"

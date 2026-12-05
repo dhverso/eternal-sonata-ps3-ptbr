@@ -1,0 +1,24 @@
+Eternal Sonata — Tradução PT-BR
+Termos de uso
+
+1. Esta tradução é feita por fãs, gratuita e sem fins lucrativos. Ela não tem nenhuma ligação com a Bandai Namco, a
+   tri-Crescendo ou qualquer outra empresa, e não é oficial nem aprovada por elas.
+
+2. Você pode baixar, usar e compartilhar a tradução de graça, desde que:
+   - não a venda nem cobre por ela, sozinha ou junto com outros arquivos;
+   - não a use para monetizar nada (pacotes pagos, sites com cobrança para baixar etc.);
+   - não distribua o jogo nem arquivos do jogo, traduzidos ou não;
+   - mantenha os créditos e este aviso ao redistribuí-la.
+
+3. Para usar a tradução, é preciso ter uma cópia do jogo original e o EternalSonataReprise (Recomp). A tradução contém apenas os
+   textos em português e as imagens redesenhadas, e não funciona sozinha.
+
+4. Eternal Sonata e todos os nomes, marcas, personagens e conteúdos do jogo pertencem aos seus donos
+   (© BANDAI NAMCO Entertainment / tri-Crescendo).
+
+5. A tradução é fornecida "como está", sem garantias. Os autores não se responsabilizam por perda de saves, dados ou
+   qualquer outro problema. Faça backup antes de usar.
+
+6. As imagens redesenhadas usam fontes livres (SIL Open Font License).
+
+7. Se você é detentor de algum direito e quer que algo seja retirado, entre em contato pelo repositório do projeto.
