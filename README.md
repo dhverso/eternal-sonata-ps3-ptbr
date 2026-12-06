@@ -5,7 +5,7 @@
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PlayStation%203-003791)
 ![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-EUA%20e%20Europa-555)
-![Release](https://img.shields.io/github/v/release/dhverso/eternal-sonata-ptbr?include_prereleases&label=tradu%C3%A7%C3%A3o)
+![Release](https://img.shields.io/github/v/release/dhverso/eternal-sonata-ps3-ptbr?include_prereleases&label=tradu%C3%A7%C3%A3o)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
 Tradução de fã do **Eternal Sonata** (PS3, versões EUA e Europa), para jogar no PC pelo
