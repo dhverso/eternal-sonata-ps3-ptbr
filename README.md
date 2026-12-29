@@ -26,6 +26,8 @@ inimigos, lugares e imagens com texto em português.
 | Tela de título | Legendas das cenas |
 | ![Menu](imagens/fotos/03_menu.jpg) | ![Batalha](imagens/fotos/04_batalha.jpg) |
 | Menu | Batalha |
+| ![Cena com legenda](imagens/fotos/11.jpg) | ![Opções](imagens/fotos/12.jpg) |
+| Cena com legenda | Opções |
 
 ## 📥 Download
 
