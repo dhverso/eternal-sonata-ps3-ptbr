@@ -13,7 +13,7 @@ Tradução de fã do **Eternal Sonata** (PS3, versões EUA e Europa), para jogar
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, legendas das cenas, golpes, itens,
 inimigos, lugares e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a tri-Crescendo
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Bandai Namco ou a tri-Crescendo
 (veja o aviso legal no fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -125,7 +125,7 @@ jeito de falar de cada personagem, medidos para caber na tela e testados no jogo
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Bandai Namco, a tri-Crescendo ou qualquer outra empresa envolvida no jogo.
   O projeto não é oficial, nem aprovado ou apoiado por elas.
 - *Eternal Sonata* e todos os nomes, marcas e personagens pertencem aos seus donos (© BANDAI NAMCO Entertainment /
